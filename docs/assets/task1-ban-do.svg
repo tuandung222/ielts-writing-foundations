@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>
+<rect width="640" height="370" fill="#fff"/>
+<text x="320" y="26" text-anchor="middle" font-size="16" fill="#333" font-weight="700">A village in 1990 and 2020</text>
+<text x="162" y="54" text-anchor="middle" font-size="15" fill="#333" font-weight="700">1990</text>
+<rect x="12" y="62" width="300" height="290" fill="#fafafa" stroke="#999"/>
+<rect x="12" y="190" width="300" height="20" fill="#8a8a8a"/>
+<text x="162" y="205" text-anchor="middle" font-size="12" fill="#fff">Main road</text>
+<rect x="12" y="318" width="300" height="26" fill="#9cc8ee"/>
+<text x="162" y="336" text-anchor="middle" font-size="12" fill="#333">River</text>
+<rect x="22" y="82" width="222" height="100" fill="#f3e6b3" stroke="#777"/>
+<text x="133" y="136" text-anchor="middle" font-size="12" fill="#333">Farmland</text>
+<rect x="252" y="142" width="50" height="40" fill="#f2c4b0" stroke="#777"/>
+<text x="277" y="166" text-anchor="middle" font-size="12" fill="#333">Shop</text>
+<rect x="22" y="218" width="60" height="54" fill="#c9d9f2" stroke="#777"/>
+<text x="52" y="249" text-anchor="middle" font-size="12" fill="#333">School</text>
+<rect x="162" y="218" width="140" height="90" fill="#bfe0c3" stroke="#777"/>
+<text x="232" y="267" text-anchor="middle" font-size="12" fill="#333">Wood</text>
+<text x="478" y="54" text-anchor="middle" font-size="15" fill="#333" font-weight="700">2020</text>
+<rect x="328" y="62" width="300" height="290" fill="#fafafa" stroke="#999"/>
+<rect x="328" y="190" width="300" height="20" fill="#8a8a8a"/>
+<text x="478" y="205" text-anchor="middle" font-size="12" fill="#fff">Main road</text>
+<rect x="328" y="318" width="300" height="26" fill="#9cc8ee"/>
+<text x="478" y="336" text-anchor="middle" font-size="12" fill="#333">River</text>
+<rect x="338" y="82" width="122" height="100" fill="#e3d3ee" stroke="#777"/>
+<text x="399" y="136" text-anchor="middle" font-size="12" fill="#333">Housing estate</text>
+<rect x="468" y="82" width="92" height="56" fill="#f2c4b0" stroke="#777"/>
+<text x="514" y="114" text-anchor="middle" font-size="12" fill="#333">Supermarket</text>
+<rect x="468" y="144" width="92" height="38" fill="#dddddd" stroke="#777"/>
+<text x="514" y="167" text-anchor="middle" font-size="12" fill="#333">Car park</text>
+<rect x="568" y="142" width="50" height="40" fill="#f2c4b0" stroke="#777"/>
+<text x="593" y="166" text-anchor="middle" font-size="12" fill="#333">Café</text>
+<rect x="338" y="218" width="120" height="54" fill="#c9d9f2" stroke="#777"/>
+<text x="398" y="249" text-anchor="middle" font-size="12" fill="#333">School</text>
+<rect x="462" y="218" width="82" height="90" fill="#dcefc2" stroke="#777"/>
+<text x="503" y="267" text-anchor="middle" font-size="12" fill="#333">Sports ground</text>
+<rect x="548" y="218" width="70" height="90" fill="#bfe0c3" stroke="#777"/>
+<text x="583" y="267" text-anchor="middle" font-size="12" fill="#333">Wood</text>
+<text x="606" y="32" text-anchor="middle" font-size="14" fill="#333" font-weight="700">N</text>
+<path d="M624 38V14" stroke="#333" stroke-width="2" marker-end="url(#m)"/>
+</svg>

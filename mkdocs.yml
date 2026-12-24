@@ -1,0 +1,110 @@
+site_name: IELTS Writing trong 7 ngày
+site_url: https://tuandung222.github.io/ielts-writing-foundations/
+repo_url: https://github.com/tuandung222/ielts-writing-foundations
+repo_name: ielts-writing-foundations
+site_description: Lộ trình 7 ngày ôn IELTS Writing Academic, tập nghĩ ý và viết bằng tiếng Việt trước khi viết tiếng Anh.
+
+theme:
+  name: material
+  language: vi
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Chế độ tối
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Chế độ sáng
+
+validation:
+  links:
+    anchors: warn
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - sane_lists
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+      clickable_checkbox: true
+
+hooks:
+  - scripts/hooks.py
+
+watch:
+  - du-lieu
+
+extra_javascript:
+  - javascripts/luyen-tu.js
+  - javascripts/sua-loi.js
+  - javascripts/o-viet.js
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Lộ trình: index.md
+  - Cách học và sửa bài: cach-hoc.md
+  - Bảy ngày:
+      - "Ngày 1: Đọc đề và trả lời": ngay/1.md
+      - "Ngày 2: Tìm ý và viết đoạn": ngay/2.md
+      - "Ngày 3: Dàn ý, mở bài, kết bài": ngay/3.md
+      - "Ngày 4: Từ ý Việt sang câu Anh": ngay/4.md
+      - "Ngày 5: Writing Task 1": ngay/5.md
+      - "Ngày 6: Thi thử và sửa bài": ngay/6.md
+      - "Ngày 7: Thi thử lần cuối": ngay/7.md
+      - Sau bảy ngày: sau-bay-ngay.md
+  - Viết có hướng dẫn:
+      - Cách dùng: huong-dan/index.md
+      - "Bài 1: Nêu ý kiến": huong-dan/1.md
+      - "Bài 2: Lợi có hơn hại": huong-dan/2.md
+      - "Bài 3: Hai câu hỏi": huong-dan/3.md
+  - Từ vựng:
+      - Cách học và lịch: tu-vung/index.md
+      - Cụm từ theo chức năng: tu-vung/chuc-nang.md
+      - Từ chính xác: tu-vung/tu-chinh-xac.md
+      - Từ vựng Task 1: tu-vung/task-1.md
+      - Ôn tập cả bộ: tu-vung/on-tap.md
+  - Tám chủ đề:
+      - Cách dùng: chu-de/index.md
+      - Công nghệ: chu-de/cong-nghe.md
+      - Gia đình và xã hội: chu-de/gia-dinh-xa-hoi.md
+      - Giáo dục: chu-de/giao-duc.md
+      - Công việc: chu-de/cong-viec.md
+      - Môi trường: chu-de/moi-truong.md
+      - Đô thị và giao thông: chu-de/do-thi.md
+      - Sức khỏe: chu-de/suc-khoe.md
+      - Nhà nước, luật pháp, văn hóa: chu-de/nha-nuoc-van-hoa.md
+  - Ngữ pháp:
+      - Danh sách 25 mẫu: ngu-phap/index.md
+      - "A. Nền của câu đúng": ngu-phap/a-cau-dung.md
+      - "B. Nối hai ý": ngu-phap/b-noi-y.md
+      - "C. Câu giàu thông tin": ngu-phap/c-cau-giau-thong-tin.md
+      - "D. Mẫu câu Task 1": ngu-phap/d-task-1.md
+      - Luyện sửa lỗi: ngu-phap/luyen-tap.md
+  - Đề và bài mẫu:
+      - Thang chấm và mục tiêu 6.5: kho/tu-cham.md
+      - Đề luyện: kho/de-luyen.md
+      - Bài mẫu: kho/bai-mau.md
+      - Tập chấm bài thật: kho/tap-cham.md
+      - Nguồn tham khảo: kho/nguon.md
