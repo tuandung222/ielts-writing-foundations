@@ -14,6 +14,10 @@ Phần lớn đề giáo dục quy về một trong ba câu: **nên dạy gì** 
 | Học trực tuyến rẻ và linh hoạt | Người vừa đi làm vừa nuôi con học được lúc 10 giờ tối. Nhưng không ai nhắc, nên nhiều người bỏ giữa chừng. | *A parent with a full-time job can study at ten in the evening, but nobody notices if he stops.* |
 | Miễn học phí mở cửa cho người nghèo | Một học sinh giỏi không phải bỏ học để đi làm. Cả xã hội có thêm bác sĩ, kỹ sư. Đổi lại, người không học đại học cũng phải đóng thuế cho việc đó. | *Free tuition means that talented students do not have to choose between a degree and a wage.* |
 | Học nhóm dạy cách không đồng ý mà vẫn làm việc được | Bài tập nhóm có người lười, có người áp đặt, giống hệt nơi làm việc sau này. | *Group work teaches pupils to disagree politely and still finish the job.* |
+| Lớp ít học sinh thì thầy cô kịp để ý từng em | Lớp 45 em, cô chỉ kịp chấm đúng sai. Lớp 25 em, cô kịp hỏi vì sao em làm sai. | *In a class of twenty-five, a teacher has time to ask a pupil why she made a mistake.* |
+| Học thêm làm khoảng cách rộng dần | Nhà có tiền cho con học thêm ba buổi một tuần, nhà không có thì thôi. Tới kỳ thi, khoảng cách đã có từ nhiều năm trước. | *Private lessons give an advantage to children whose parents can pay, long before the exam itself.* |
+| Chia lớp theo trình độ giúp dạy đúng tốc độ | Em giỏi không phải chờ, em yếu được dạy chậm lại. Đây là lý lẽ mạnh nhất của phía ủng hộ. Mặt trái: em ở lớp yếu dễ tin rằng mình kém và thôi cố gắng. | *Pupils in the lowest group may come to believe that they are not clever and stop trying.* |
+| Đại học không phải con đường duy nhất | Một thợ điện giỏi có việc ngay và không mắc nợ học phí. Trong khi đó, không ít cử nhân làm công việc không cần tới tấm bằng. | *A trained electrician may find work more quickly than a graduate whose degree does not lead to a particular job.* |
 
 ## Từ vựng
 

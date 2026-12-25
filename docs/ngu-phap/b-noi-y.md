@@ -156,7 +156,7 @@ Tiếng Việt dùng "làm cho", "giúp", "khiến" với cùng một kiểu câ
     | *This makes people to spend more.* | *This makes people **spend** more.* |
     | *Phones allow us work anywhere.* | *Phones allow us **to work** anywhere.* |
     | *This leads to people are tired.* | *This **makes people tired**.* |
-| *This causes people tired.* | *This **causes people to feel** tired.* |
+    | *This causes people tired.* | *This **causes people to feel** tired.* |
     | *It prevents them to study.* | *It prevents them **from studying**.* |
 
 **Bài tập.**

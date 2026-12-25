@@ -1,4 +1,4 @@
-# Bộ từ vựng: 246 cụm
+# Bộ từ vựng: 318 cụm
 
 Bộ này gồm bốn nhóm:
 
@@ -7,9 +7,9 @@ Bộ này gồm bốn nhóm:
 | [Cụm từ theo chức năng](chuc-nang.md) | 39 | Mọi bài Task 2 |
 | [Từ chính xác thay cho từ chung chung](tu-chinh-xac.md) | 25 | Mọi bài Task 2 |
 | [Từ vựng Task 1](task-1.md) | 38 | Task 1 |
-| [Tám chủ đề](../chu-de/index.md) | 144 | Task 2, theo đề |
+| [Mười hai chủ đề](../chu-de/index.md) | 216 | Task 2, theo đề |
 
-Dấu ★ là cụm **cốt lõi**, học trước. Nếu không đủ thời gian, chỉ học phần cốt lõi.
+Dấu ★ là cụm **cốt lõi**, học trước. Trong bảy ngày, học phần cốt lõi là đủ. Phần còn lại và bốn bộ Truyền thông, Toàn cầu hóa, Thể thao, Tội phạm dành cho những tuần sau, hoặc để tra khi gặp đề thuộc nhóm đó.
 
 ## Lý do học theo cụm
 

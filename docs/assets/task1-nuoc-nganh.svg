@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 346" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>
+<rect width="640" height="346" fill="#fff"/>
+<text x="320" y="26" text-anchor="middle" font-size="16" fill="#333" font-weight="700">Water used in one town by sector, 2025</text>
+<path d="M320.0 212L320.0 136.0A76 76 0 1 1 296.5 284.3Z" fill="#2a78d6" stroke="#fff" stroke-width="2"/>
+<text x="405" y="226" text-anchor="start" font-size="15" fill="#333" font-weight="700">Farming</text>
+<text x="405" y="243" text-anchor="start" font-size="15" fill="#333">55%</text>
+<path d="M320.0 212L296.5 284.3A76 76 0 0 1 244.6 202.5Z" fill="#d95f1e" stroke="#fff" stroke-width="2"/>
+<text x="247" y="265" text-anchor="end" font-size="15" fill="#333" font-weight="700">Industry</text>
+<text x="247" y="282" text-anchor="end" font-size="15" fill="#333">22%</text>
+<path d="M320.0 212L244.6 202.5A76 76 0 0 1 296.5 139.7Z" fill="#128a5e" stroke="#fff" stroke-width="2"/>
+<text x="254" y="145" text-anchor="end" font-size="15" fill="#333" font-weight="700">Homes</text>
+<text x="254" y="162" text-anchor="end" font-size="15" fill="#333">18%</text>
+<path d="M320.0 212L296.5 139.7A76 76 0 0 1 320.0 136.0Z" fill="#a5429a" stroke="#fff" stroke-width="2"/>
+<text x="307" y="109" text-anchor="middle" font-size="15" fill="#333" font-weight="700">Other</text>
+<text x="307" y="126" text-anchor="middle" font-size="15" fill="#333">5%</text>
+</svg>

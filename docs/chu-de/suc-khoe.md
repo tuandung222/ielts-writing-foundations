@@ -14,6 +14,10 @@
 | Trường học là nơi hình thành thói quen | Trẻ tìm được một môn thể thao mình thích thì có thể chơi tới lớn. Giờ thể dục toàn chạy vòng quanh sân thì ngược lại. | *A child who discovers a sport she enjoys may continue to play it for the rest of her life.* |
 | Ngủ ít vì buổi tối là thời gian riêng duy nhất | Cả ngày làm cho người khác, tối muộn mới là của mình, nên cố thức. Muốn sửa phải trả lại thời gian rảnh ban ngày. | *Many people stay up late because the night is the only time that belongs to them.* |
 | Sức khỏe tinh thần khó nói ra | Gãy tay thì ai cũng thấy, kiệt sức thì không. Người ta sợ bị xem là yếu nên giấu tới lúc nghỉ việc. | *Everyone can see a broken arm, but an exhausted employee may hide the problem until she resigns.* |
+| Sức khỏe là trách nhiệm của mỗi người | Không ai ép ai hút thuốc. Nếu nhà nước lo hết, người sống lành mạnh phải đóng thuế cho lựa chọn của người khác. Đây là lý lẽ mạnh nhất chống lại việc nhà nước can thiệp. | *Nobody is forced to smoke, so some taxpayers ask why they should pay for other people's choices.* |
+| Lựa chọn lành mạnh phụ thuộc vào túi tiền | Rau quả tươi đắt hơn mì gói, phòng tập thì tốn tiền. Khuyên một người làm hai việc "hãy ăn uống lành mạnh" thì dễ, làm theo mới khó. | *Fresh vegetables cost more than instant noodles, so advice about healthy eating is easier to give than to follow.* |
+| Về lâu dài, dân số già làm tăng chi phí y tế | Người ta sống lâu hơn, nhưng những năm cuối thường cần thuốc men mỗi ngày. Trong khi đó, số người trẻ đóng thuế ít đi. | *As people live longer, more of them need daily medicine for many years.* |
+| Nơi làm việc quyết định một phần sức khỏe | Ngồi tám tiếng, ăn trưa trước màn hình. Công ty cho nghỉ trưa đủ dài và có chỗ để xe đạp thì nhân viên vận động mà không cần cố. | *Employees who have a proper lunch break and a place to leave a bicycle move more without making a special effort.* |
 
 ## Từ vựng
 

@@ -14,6 +14,10 @@ Nhóm này gồm các đề về ngân sách nhà nước, luật pháp, tội p
 | Ra tù không có việc thì dễ tái phạm | Lý lịch xấu, không ai nhận. Dạy nghề trong tù tốn tiền nhưng rẻ hơn giam lại lần nữa. | *Someone who leaves prison without a skill or a job may soon commit another crime.* |
 | Du lịch nuôi sống và cũng làm hỏng | Tiền khách trả giúp sửa di tích. Nhưng khi nhà cổ thành quán cà phê hết, cái làm khách tìm tới cũng mất. | *Visitors pay for the repair of old streets, but too many of them can drive local people away.* |
 | Ngôn ngữ và phong tục cần được dùng thì mới sống | Đưa vào bảo tàng thì giữ được hình thức. Dạy trẻ con hát bằng tiếng đó thì nó còn sống. | *A language survives when children play in it, not when it is recorded in a museum.* |
+| Chi cho văn hóa cũng là tạo việc làm | Một liên hoan phim cần thợ điện, tài xế, khách sạn, quán ăn. Tiền chi cho văn hóa quay lại thành lương của nhiều người. | *A film festival pays electricians, drivers and hotel staff as well as artists.* |
+| Đóng thuế cho thứ mình không dùng | Người không bao giờ đi xem kịch vẫn đóng thuế nuôi nhà hát. Đây là lý lẽ mạnh nhất của phía phản đối. Câu trả lời thường gặp: người không có con vẫn đóng thuế cho trường học. | *People without children still pay for schools, so it is not strange to ask people who never go to the theatre to help pay for one.* |
+| Luật chỉ có tác dụng khi dân thấy hợp lý | Một quy định mà đa số thấy đúng thì được làm theo cả khi vắng người kiểm tra. Luật đi trước dân quá xa thì bị lờ đi. | *A law that most people find reasonable is obeyed even when nobody is watching.* |
+| Công trình cũ đã phá thì không xây lại được | Một bãi đỗ xe có thể xây ở chỗ khác bất cứ lúc nào. Ngôi nhà hai trăm năm tuổi bị phá thì hết. Quyết định không sửa lại được nên cần làm chậm. | *A car park can be built anywhere, but a two-hundred-year-old house cannot be built again.* |
 
 ## Từ vựng
 

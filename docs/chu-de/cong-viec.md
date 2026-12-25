@@ -14,6 +14,10 @@
 | Làm từ xa thiệt cho người mới | Người mới học bằng cách nghe đồng nghiệp xử lý việc khó. Ở nhà thì không nghe được. | *New employees learn by listening to experienced colleagues, which rarely happens in a video call.* |
 | Yêu công việc giúp chịu được giai đoạn khó | Lương tăng thì vui vài tháng rồi quen. Việc có ý nghĩa thì mỗi ngày đều có lý do để làm. | *A pay rise is exciting for a few months, whereas interesting work gives people a reason to get up every day.* |
 | Tuổi nghỉ hưu nên linh hoạt | Giáo viên 65 tuổi có thể vẫn dạy tốt, thợ xây 55 tuổi có thể đã đau lưng. Một con số chung không công bằng cho cả hai. | *A teacher may work well at 65, while a builder's body may be worn out at 55.* |
+| Lương cao cho người ta quyền lựa chọn | Người có tiền để dành mới dám bỏ một chỗ làm tồi. Người sống nhờ từng tháng lương thì phải chịu. Đây là lý lẽ mạnh nhất của phía coi trọng lương. | *Savings give an employee the freedom to leave a bad job, which is why salary matters so much.* |
+| Tự làm chủ thì tự do hơn và rủi ro hơn | Chị chủ tiệm bánh muốn nghỉ lúc nào cũng được. Nhưng ốm một tuần là mất thu nhập một tuần, và không ai đóng bảo hiểm cho chị. | *The owner of a small bakery can choose her own hours, but she earns nothing in a week when she is ill.* |
+| Thất nghiệp càng lâu càng khó bắt đầu | Hai năm không đi làm, kỹ năng cũ dần, hồ sơ có một khoảng trống. Nhà tuyển dụng chọn người vừa ra trường thay cho người ra trường đã lâu mà chưa đi làm. | *The longer a young person is out of work, the harder it becomes to get a first job.* |
+| Nghỉ phép dài có lợi cho cả công ty | Nhân viên nghỉ hai tuần quay lại làm tốt hơn. Trong lúc họ vắng, đồng nghiệp học được phần việc của họ. | *While one employee is on holiday, a colleague learns to do the job, so the team becomes less dependent on one person.* |
 
 ## Từ vựng
 

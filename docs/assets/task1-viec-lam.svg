@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Arial, Helvetica, sans-serif">
+<rect width="640" height="380" fill="#fff"/>
+<text x="320" y="24" text-anchor="middle" font-size="16" fill="#333" font-weight="700">Workers in three sectors in one town, 1990 to 2020</text>
+<text x="14" y="60" text-anchor="start" font-size="12" fill="#555">Thousands of workers</text>
+<line x1="62" x2="520" y1="336.0" y2="336.0" stroke="#888"/>
+<text x="54" y="340" text-anchor="end" font-size="12" fill="#555">0</text>
+<line x1="62" x2="520" y1="284.4" y2="284.4" stroke="#e2e2e2"/>
+<text x="54" y="288" text-anchor="end" font-size="12" fill="#555">10</text>
+<line x1="62" x2="520" y1="232.8" y2="232.8" stroke="#e2e2e2"/>
+<text x="54" y="237" text-anchor="end" font-size="12" fill="#555">20</text>
+<line x1="62" x2="520" y1="181.2" y2="181.2" stroke="#e2e2e2"/>
+<text x="54" y="185" text-anchor="end" font-size="12" fill="#555">30</text>
+<line x1="62" x2="520" y1="129.6" y2="129.6" stroke="#e2e2e2"/>
+<text x="54" y="134" text-anchor="end" font-size="12" fill="#555">40</text>
+<line x1="62" x2="520" y1="78.0" y2="78.0" stroke="#e2e2e2"/>
+<text x="54" y="82" text-anchor="end" font-size="12" fill="#555">50</text>
+<text x="78" y="360" text-anchor="middle" font-size="13" fill="#333">1990</text>
+<text x="220" y="360" text-anchor="middle" font-size="13" fill="#333">2000</text>
+<text x="362" y="360" text-anchor="middle" font-size="13" fill="#333">2010</text>
+<text x="504" y="360" text-anchor="middle" font-size="13" fill="#333">2020</text>
+<polyline points="78.0,181.2 220.0,222.5 362.0,263.8 504.0,294.7" fill="none" stroke="#2a78d6" stroke-width="2.5"/>
+<circle cx="78.0" cy="181.2" r="4.5" fill="#2a78d6" stroke="#fff" stroke-width="1.5"/>
+<circle cx="220.0" cy="222.5" r="4.5" fill="#2a78d6" stroke="#fff" stroke-width="1.5"/>
+<circle cx="362.0" cy="263.8" r="4.5" fill="#2a78d6" stroke="#fff" stroke-width="1.5"/>
+<circle cx="504.0" cy="294.7" r="4.5" fill="#2a78d6" stroke="#fff" stroke-width="1.5"/>
+<text x="518" y="300" text-anchor="start" font-size="13" fill="#333" font-weight="700">Farming</text>
+<text x="78" y="172" text-anchor="middle" font-size="12" fill="#333">30</text>
+<text x="220" y="213" text-anchor="middle" font-size="12" fill="#333">22</text>
+<text x="362" y="255" text-anchor="middle" font-size="12" fill="#333">14</text>
+<text x="504" y="286" text-anchor="middle" font-size="12" fill="#333">8</text>
+<polyline points="78.0,243.1 220.0,191.5 362.0,212.2 504.0,258.6" fill="none" stroke="#d95f1e" stroke-width="2.5"/>
+<circle cx="78.0" cy="243.1" r="4.5" fill="#d95f1e" stroke="#fff" stroke-width="1.5"/>
+<circle cx="220.0" cy="191.5" r="4.5" fill="#d95f1e" stroke="#fff" stroke-width="1.5"/>
+<circle cx="362.0" cy="212.2" r="4.5" fill="#d95f1e" stroke="#fff" stroke-width="1.5"/>
+<circle cx="504.0" cy="258.6" r="4.5" fill="#d95f1e" stroke="#fff" stroke-width="1.5"/>
+<text x="518" y="264" text-anchor="start" font-size="13" fill="#333" font-weight="700">Manufacturing</text>
+<text x="78" y="234" text-anchor="middle" font-size="12" fill="#333">18</text>
+<text x="220" y="183" text-anchor="middle" font-size="12" fill="#333">28</text>
+<text x="362" y="203" text-anchor="middle" font-size="12" fill="#333">24</text>
+<text x="504" y="250" text-anchor="middle" font-size="12" fill="#333">15</text>
+<polyline points="78.0,284.4 220.0,253.4 362.0,181.2 504.0,119.3" fill="none" stroke="#128a5e" stroke-width="2.5"/>
+<circle cx="78.0" cy="284.4" r="4.5" fill="#128a5e" stroke="#fff" stroke-width="1.5"/>
+<circle cx="220.0" cy="253.4" r="4.5" fill="#128a5e" stroke="#fff" stroke-width="1.5"/>
+<circle cx="362.0" cy="181.2" r="4.5" fill="#128a5e" stroke="#fff" stroke-width="1.5"/>
+<circle cx="504.0" cy="119.3" r="4.5" fill="#128a5e" stroke="#fff" stroke-width="1.5"/>
+<text x="518" y="124" text-anchor="start" font-size="13" fill="#333" font-weight="700">Services</text>
+<text x="78" y="275" text-anchor="middle" font-size="12" fill="#333">10</text>
+<text x="220" y="244" text-anchor="middle" font-size="12" fill="#333">16</text>
+<text x="362" y="172" text-anchor="middle" font-size="12" fill="#333">30</text>
+<text x="504" y="110" text-anchor="middle" font-size="12" fill="#333">42</text>
+</svg>

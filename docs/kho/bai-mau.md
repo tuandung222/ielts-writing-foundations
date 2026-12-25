@@ -4,6 +4,8 @@ Các bài ở đây do repo tự viết và **chưa được giám khảo IELTS 
 
 Cách đọc có lợi nhất: đọc đề, tự lập dàn ý 7 phút, **rồi mới** mở bài.
 
+Bài mẫu khác nằm ở ba nơi: [bài viết cho 24 đề luyện](../bai-mau-de/index.md), [năm dạng đề](../dang-de/index.md) với một bài được phân tích từng đoạn cho mỗi dạng, và [Task 1](../task-1/index.md) với hai bài cho mỗi loại hình.
+
 ## Một bài mức 6 và bản viết lại
 
 Đề này chính là bài chẩn đoán của [Ngày 1](../ngay/1.md#4-bai-chan-oan).

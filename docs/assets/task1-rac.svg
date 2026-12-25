@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 346" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>
+<rect width="640" height="346" fill="#fff"/>
+<text x="320" y="26" text-anchor="middle" font-size="16" fill="#333" font-weight="700">How household waste was dealt with in one town</text>
+<text x="160" y="64" text-anchor="middle" font-size="15" fill="#333" font-weight="700">2005</text>
+<path d="M160.0 212L160.0 136.0A76 76 0 1 1 108.0 267.4Z" fill="#2a78d6" stroke="#fff" stroke-width="2"/>
+<text x="240" y="248" text-anchor="start" font-size="15" fill="#333" font-weight="700">Landfill</text>
+<text x="240" y="265" text-anchor="start" font-size="15" fill="#333">62%</text>
+<path d="M160.0 212L108.0 267.4A76 76 0 0 1 91.2 179.6Z" fill="#d95f1e" stroke="#fff" stroke-width="2"/>
+<text x="76" y="229" text-anchor="end" font-size="15" fill="#333" font-weight="700">Burned</text>
+<text x="76" y="246" text-anchor="end" font-size="15" fill="#333">20%</text>
+<path d="M160.0 212L91.2 179.6A76 76 0 0 1 136.5 139.7Z" fill="#128a5e" stroke="#fff" stroke-width="2"/>
+<text x="103" y="133" text-anchor="end" font-size="15" fill="#333" font-weight="700">Recycled</text>
+<text x="103" y="150" text-anchor="end" font-size="15" fill="#333">13%</text>
+<path d="M160.0 212L136.5 139.7A76 76 0 0 1 160.0 136.0Z" fill="#a5429a" stroke="#fff" stroke-width="2"/>
+<text x="147" y="109" text-anchor="middle" font-size="15" fill="#333" font-weight="700">Compost</text>
+<text x="147" y="126" text-anchor="middle" font-size="15" fill="#333">5%</text>
+<text x="480" y="64" text-anchor="middle" font-size="15" fill="#333" font-weight="700">2025</text>
+<path d="M480.0 212L480.0 136.0A76 76 0 0 1 556.0 212.0Z" fill="#2a78d6" stroke="#fff" stroke-width="2"/>
+<text x="541" y="138" text-anchor="start" font-size="15" fill="#333" font-weight="700">Landfill</text>
+<text x="541" y="155" text-anchor="start" font-size="15" fill="#333">25%</text>
+<path d="M480.0 212L556.0 212.0A76 76 0 0 1 494.2 286.7Z" fill="#d95f1e" stroke="#fff" stroke-width="2"/>
+<text x="546" y="275" text-anchor="start" font-size="15" fill="#333" font-weight="700">Burned</text>
+<text x="546" y="292" text-anchor="start" font-size="15" fill="#333">22%</text>
+<path d="M480.0 212L494.2 286.7A76 76 0 0 1 424.6 160.0Z" fill="#128a5e" stroke="#fff" stroke-width="2"/>
+<text x="405" y="259" text-anchor="end" font-size="15" fill="#333" font-weight="700">Recycled</text>
+<text x="405" y="276" text-anchor="end" font-size="15" fill="#333">40%</text>
+<path d="M480.0 212L424.6 160.0A76 76 0 0 1 480.0 136.0Z" fill="#a5429a" stroke="#fff" stroke-width="2"/>
+<text x="446" y="116" text-anchor="end" font-size="15" fill="#333" font-weight="700">Compost</text>
+<text x="446" y="133" text-anchor="end" font-size="15" fill="#333">13%</text>
+</svg>

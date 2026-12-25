@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 382" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>
+<rect width="640" height="382" fill="#fff"/>
+<text x="320" y="26" text-anchor="middle" font-size="16" fill="#333" font-weight="700">How orange juice is produced</text>
+<rect x="14" y="54" width="184" height="74" rx="8" fill="#eef4fc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="106" y="86" text-anchor="middle" font-size="15" fill="#333" font-weight="700">1. Pick</text>
+<text x="106" y="108" text-anchor="middle" font-size="12.5" fill="#333">by hand, on farms</text>
+<path d="M201 91.0H225" fill="none" stroke="#555" stroke-width="1.8" marker-end="url(#m)"/>
+<rect x="228" y="54" width="184" height="74" rx="8" fill="#eef4fc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="320" y="86" text-anchor="middle" font-size="15" fill="#333" font-weight="700">2. Transport</text>
+<text x="320" y="108" text-anchor="middle" font-size="12.5" fill="#333">by lorry, to the factory</text>
+<path d="M415 91.0H439" fill="none" stroke="#555" stroke-width="1.8" marker-end="url(#m)"/>
+<rect x="442" y="54" width="184" height="74" rx="8" fill="#eef4fc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="534" y="86" text-anchor="middle" font-size="15" fill="#333" font-weight="700">3. Wash and sort</text>
+<text x="534" y="108" text-anchor="middle" font-size="12.5" fill="#333">damaged fruit removed</text>
+<path d="M534.0 131V147H106.0V163" fill="none" stroke="#555" stroke-width="1.8" marker-end="url(#m)"/>
+<rect x="14" y="166" width="184" height="74" rx="8" fill="#eef4fc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="106" y="198" text-anchor="middle" font-size="15" fill="#333" font-weight="700">4. Squeeze</text>
+<text x="106" y="220" text-anchor="middle" font-size="12.5" fill="#333">peel goes to animal feed</text>
+<path d="M201 203.0H225" fill="none" stroke="#555" stroke-width="1.8" marker-end="url(#m)"/>
+<rect x="228" y="166" width="184" height="74" rx="8" fill="#eef4fc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="320" y="198" text-anchor="middle" font-size="15" fill="#333" font-weight="700">5. Heat</text>
+<text x="320" y="220" text-anchor="middle" font-size="12.5" fill="#333">to 90°C, for 30 seconds</text>
+<path d="M415 203.0H439" fill="none" stroke="#555" stroke-width="1.8" marker-end="url(#m)"/>
+<rect x="442" y="166" width="184" height="74" rx="8" fill="#eef4fc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="534" y="198" text-anchor="middle" font-size="15" fill="#333" font-weight="700">6. Cool</text>
+<text x="534" y="220" text-anchor="middle" font-size="12.5" fill="#333">to 4°C</text>
+<path d="M534.0 243V259H106.0V275" fill="none" stroke="#555" stroke-width="1.8" marker-end="url(#m)"/>
+<rect x="14" y="278" width="184" height="74" rx="8" fill="#eef4fc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="106" y="310" text-anchor="middle" font-size="15" fill="#333" font-weight="700">7. Fill</text>
+<text x="106" y="332" text-anchor="middle" font-size="12.5" fill="#333">1-litre cartons, sealed</text>
+<path d="M201 315.0H225" fill="none" stroke="#555" stroke-width="1.8" marker-end="url(#m)"/>
+<rect x="228" y="278" width="184" height="74" rx="8" fill="#eef4fc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="320" y="310" text-anchor="middle" font-size="15" fill="#333" font-weight="700">8. Deliver</text>
+<text x="320" y="332" text-anchor="middle" font-size="12.5" fill="#333">cold lorries, to shops</text>
+</svg>

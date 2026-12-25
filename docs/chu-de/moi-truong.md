@@ -14,6 +14,10 @@ Hai câu hỏi hay gặp nhất: **ai phải chịu trách nhiệm** (cá nhân,
 | Bảo vệ môi trường có thể làm mất việc | Đóng mỏ than thì không khí sạch nhưng cả thị trấn mất việc. Giải pháp phải kèm việc làm mới. | *Closing a coal mine cleans the air, but it also leaves a town without work.* |
 | Đồ rẻ gây ra chi phí mà người mua không trả | Áo mặc ba lần rồi bỏ thì rẻ cho người mua, còn chi phí xử lý rác thì cả thành phố chịu. | *A cheap shirt that is worn three times is cheap only for the person who buys it.* |
 | Trẻ em mang thói quen về nhà | Học phân loại rác ở trường, về nhắc bố mẹ. Nhưng trẻ em không quyết định được nhà máy xả gì ra sông. | *Children who sort rubbish at school often teach their parents to do the same.* |
+| Nước nghèo cần phát triển trước | Bảo một nước còn thiếu điện đóng nhà máy điện than là bảo họ nghèo lâu hơn. Nước giàu đã xả thải từ lâu nên phải gánh phần lớn hơn. Đây là lý lẽ mạnh nhất chống lại các quy định chung. | *It is difficult to ask a country where many homes have no electricity to close its power stations.* |
+| Công nghệ sạch rẻ dần | Tấm pin mặt trời từng chỉ nhà khá giả mới lắp. Khi giá giảm, nông dân cũng lắp để chạy máy bơm. | *Solar panels were once a luxury, but farmers now use them to run water pumps.* |
+| Về lâu dài, người gây ra ít nhất lại chịu nhiều nhất | Nước biển dâng làm mặn ruộng lúa của người nông dân chưa từng đi máy bay. | *Rising seas damage the fields of farmers who have never been on a plane.* |
+| Dùng lâu tốt hơn tái chế | Tái chế vẫn tốn điện, tốn nước. Một cái bình dùng năm năm thay cho hàng trăm cái chai. Đồ sửa được thì không phải mua mới. | *Using one bottle for five years is better for the environment than buying and recycling hundreds of plastic ones.* |
 
 ## Từ vựng
 

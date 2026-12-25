@@ -14,6 +14,10 @@
 | Công viên là phòng khách của người ở nhà nhỏ | Nhà 30 mét vuông thì trẻ con không có chỗ chạy. Công viên miễn phí nên ai cũng dùng được. | *For a family in a small flat, the park is the only place where children can run.* |
 | Thành phố hút hết người trẻ ở quê | Quê còn người già, trường học và trạm xá đóng cửa vì ít người, càng ít lý do để quay về. | *When the young leave, schools close, and then there is even less reason to stay.* |
 | Đưa việc làm ra khỏi trung tâm | Dời vài cơ quan nhà nước về tỉnh thì người ta có lý do ở lại, trung tâm bớt tải. | *Moving some government offices to smaller towns would give people a reason to stay there.* |
+| Thành phố lớn cho nhiều cơ hội hơn | Ở thị trấn chỉ có vài nghề. Ở thành phố, một người thích thiết kế tìm được lớp học, việc làm và người cùng nghề. Đây là lý do người trẻ vẫn tới dù nhà đắt. | *A young designer can find classes, work and other designers in a big city, but not in a small town.* |
+| Thu phí xe vào trung tâm | Ai có lựa chọn khác sẽ để xe ở nhà, đường thoáng cho xe buýt và xe cứu thương. Nhưng người lương thấp buộc phải lái xe đi làm là người chịu nặng nhất. | *A charge for driving into the centre clears the roads, but it is hardest on low-paid workers who have no other way to travel.* |
+| Về lâu dài, làm việc từ xa thay đổi nơi người ta ở | Khi không phải tới văn phòng mỗi ngày, người ta dọn về thị trấn nhỏ. Quán ăn quanh tòa văn phòng mất khách, còn thị trấn có thêm người trẻ. | *If employees need to visit the office only once a week, they can live in a smaller town.* |
+| Không khí bẩn hại trẻ em trước | Trường nằm cạnh đường lớn thì giờ ra chơi nào các em cũng hít khói xe. Người lớn chọn được chỗ ở, trẻ con thì không. | *Children at a school beside a main road breathe traffic fumes every time they play outside.* |
 
 ## Từ vựng
 

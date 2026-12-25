@@ -14,6 +14,10 @@ Các đề nhóm này thường mô tả một thay đổi trong cách người 
 | Con học theo điều bố mẹ làm, không theo điều bố mẹ nói | Bố mẹ dặn con bỏ điện thoại trong khi tay mình đang cầm điện thoại thì lời dặn mất tác dụng. | *Children copy what their parents do rather than what they say.* |
 | Mua sắm để được nhìn nhận | Điện thoại cũ vẫn dùng tốt nhưng ngại mang ra trước bạn bè. Kết quả là nợ và rác. | *Some people replace a phone that still works because they are afraid of looking poor.* |
 | Tình nguyện kết nối người lạ | Dọn một công viên cùng nhau một buổi sáng, sau đó gặp nhau ngoài đường biết chào hỏi. | *People who clean a park together on Saturday greet each other in the street on Monday.* |
+| Ba thế hệ chung nhà có lợi cho cả người già lẫn trẻ nhỏ | Ông bà đón cháu lúc bốn giờ, bố mẹ yên tâm làm tới sáu giờ. Cháu được nghe chuyện ngày xưa, ông bà có người trò chuyện. | *When grandparents collect the children from school, the parents can work until six without worrying.* |
+| Chung nhà cũng dễ sinh mâu thuẫn | Bà cho cháu ăn kẹo trước bữa cơm, mẹ không đồng ý. Không ai có chỗ riêng. Ở gần nhau, cách vài con phố, là một cách dung hòa. | *Living a few streets apart may give a family the support of grandparents without daily arguments.* |
+| Có con muộn thì vững tiền hơn nhưng ít thời gian hơn | Bố mẹ 38 tuổi có tiền và kiên nhẫn hơn lúc 25. Nhưng lúc con còn nhỏ thì ông bà đã yếu, khó phụ giúp, và khi con vào đại học thì bố mẹ sắp về hưu. | *Parents who have their first child at thirty-eight are close to retirement when that child starts university.* |
+| Về lâu dài, ít con thì ít người chăm người già | Hai vợ chồng đều là con một phải lo cho bốn bố mẹ già. Trước kia việc này chia cho năm, sáu anh chị em. | *A couple who are both only children may have to look after four elderly parents.* |
 
 ## Từ vựng
 

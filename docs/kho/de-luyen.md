@@ -20,6 +20,7 @@ Dưới mỗi đề, trừ đề 19 đã có bài mẫu, có một dàn ý gấp
 1. Tự lập dàn ý 7 phút trước, dù chỉ được hai dòng.
 2. Mở ra, so xem dàn ý mẫu lấy ý từ **người nào**, đi tới **hậu quả gì**.
 3. Đóng lại và viết. Không vừa nhìn vừa viết.
+4. Viết xong mới mở **bài viết trọn**, có liên kết ở cuối mỗi dàn ý, và so theo [bốn bước](../bai-mau-de/index.md#cach-dung-mot-bai-mau).
 
 Bí hoàn toàn thì mở dàn ý, đọc, đóng lại, rồi lập lại dàn ý đó theo trí nhớ và thay các ví dụ bằng chuyện của mình. Làm vậy vẫn là đang tập.
 
@@ -42,6 +43,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
 
         **Một câu dùng được:** *The purpose of a business letter is the letter itself, whereas the purpose of a school essay is the thinking behind it.*
 
+        **Bài viết trọn:** [đề 1](../bai-mau-de/cong-nghe.md#e-1-dung-ai-e-viet), mở sau khi đã tự viết.
+
 2. **YK** *Some people think that technology has made people less patient. To what extent do you agree or disagree?*
 
     ??? example "Dàn ý đề 2"
@@ -55,6 +58,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
 
         **Một câu dùng được:** *People who once waited a week for a letter now worry when a message is not answered within an hour.*
 
+        **Bài viết trọn:** [đề 2](../bai-mau-de/cong-nghe.md#e-2-cong-nghe-va-su-kien-nhan), mở sau khi đã tự viết.
+
 3. **NN** *Many older people find it difficult to use online services. What problems does this cause? How can these problems be solved?*
 
     ??? example "Dàn ý đề 3"
@@ -67,6 +72,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
         3. Giải pháp cho 2: lớp nhỏ ở thư viện, sinh viên dạy ngay trên máy của ông bà, gồm cả cách nhận ra tin nhắn lừa.
 
         **Một câu dùng được:** *A service that can be used only through an app is closed to anyone who cannot use the app.*
+
+        **Bài viết trọn:** [đề 3](../bai-mau-de/cong-nghe.md#e-3-nguoi-lon-tuoi-va-dich-vu-truc-tuyen), mở sau khi đã tự viết.
 
 ### Gia đình và xã hội
 
@@ -83,6 +90,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
 
         **Một câu dùng được:** *Neighbours do not have to be friends, but they should know enough about each other to notice when something is wrong.*
 
+        **Bài viết trọn:** [đề 4](../bai-mau-de/gia-dinh-xa-hoi.md#e-4-hang-xom-o-thanh-pho), mở sau khi đã tự viết.
+
 5. **HQĐ** *Some people think that elderly people should live with their families, while others think that care homes are a better choice. Discuss both views and give your own opinion.*
 
     ??? example "Dàn ý đề 5"
@@ -96,6 +105,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
 
         **Một câu dùng được:** *A daughter who visits every weekend may give her mother more attention than a son who lives with her but is always at work.*
 
+        **Bài viết trọn:** [đề 5](../bai-mau-de/gia-dinh-xa-hoi.md#e-5-noi-o-cua-nguoi-gia), mở sau khi đã tự viết.
+
 6. **YK** *Parents should not give their children money for doing housework. Do you agree or disagree?*
 
     ??? example "Dàn ý đề 6"
@@ -108,6 +119,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
         3. Phía kia: trả tiền dạy con giá trị của tiền. Trả lời: có cách khác, như tiền tiêu vặt cố định, hoặc trả công cho việc **ngoài** phần mình, chẳng hạn rửa xe.
 
         **Một câu dùng được:** *Nobody pays a parent for cooking dinner, so it is strange to pay a child for clearing the table.*
+
+        **Bài viết trọn:** [đề 6](../bai-mau-de/gia-dinh-xa-hoi.md#e-6-tra-tien-cho-viec-nha), mở sau khi đã tự viết.
 
 ### Giáo dục
 
@@ -124,6 +137,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
 
         **Một câu dùng được:** *A teacher can see from a child's face that she is lost, which a recorded video can never do.*
 
+        **Bài viết trọn:** [đề 7](../bai-mau-de/giao-duc.md#e-7-lop-hoc-va-hoc-truc-tuyen), mở sau khi đã tự viết.
+
 8. **YK** *Every secondary school pupil should learn how to cook and manage money. To what extent do you agree or disagree?*
 
     ??? example "Dàn ý đề 8"
@@ -137,6 +152,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
 
         **Một câu dùng được:** *Most pupils will never need to prove a theorem again, but all of them will have to pay rent and make dinner.*
 
+        **Bài viết trọn:** [đề 8](../bai-mau-de/giao-duc.md#e-8-day-nau-an-va-quan-ly-tien), mở sau khi đã tự viết.
+
 9. **HCH** *Fewer young people want to become teachers. Why is this? What effects will it have on society?*
 
     ??? example "Dàn ý đề 9"
@@ -149,6 +166,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
         3. Hậu quả lâu dài: giáo viên ít thì họ chọn trường ở thành phố, trường vùng xa thiếu người dạy, khoảng cách rộng thêm.
 
         **Một câu dùng được:** *When teachers are scarce, they can choose where to work, and few of them choose a remote village.*
+
+        **Bài viết trọn:** [đề 9](../bai-mau-de/giao-duc.md#e-9-it-nguoi-muon-lam-giao-vien), mở sau khi đã tự viết.
 
 ### Công việc
 
@@ -165,6 +184,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
 
         **Một câu dùng được:** *A second job is an opportunity for those who choose it and a burden for those who have no choice.*
 
+        **Bài viết trọn:** [đề 10](../bai-mau-de/cong-viec.md#e-10-lam-them-viec-thu-hai), mở sau khi đã tự viết.
+
 11. **YK** *The most important thing about a job is the salary. To what extent do you agree or disagree?*
 
     ??? example "Dàn ý đề 11"
@@ -178,6 +199,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
 
         **Một câu dùng được:** *Extra money changes little for someone who already has enough, whereas a disrespectful manager spoils every working day.*
 
+        **Bài viết trọn:** [đề 11](../bai-mau-de/cong-viec.md#e-11-luong-va-cong-viec), mở sau khi đã tự viết.
+
 12. **NN** *Many employees feel exhausted at work. What are the causes of this? What can companies do to help?*
 
     ??? example "Dàn ý đề 12"
@@ -190,6 +213,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
         3. Giải pháp cho 2: buổi sáng không họp. Ai cần hỏi thì viết ra, nhiều cuộc họp tự biến mất.
 
         **Một câu dùng được:** *When every task is urgent, employees cannot tell what really matters, so they try to do everything and finish nothing.*
+
+        **Bài viết trọn:** [đề 12](../bai-mau-de/cong-viec.md#e-12-nhan-vien-kiet-suc), mở sau khi đã tự viết.
 
 ### Môi trường
 
@@ -206,6 +231,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
 
         **Một câu dùng được:** *A law against plastic bags is easy to pass once most shoppers already bring their own.*
 
+        **Bài viết trọn:** [đề 13](../bai-mau-de/moi-truong.md#e-13-viec-nho-cua-tung-nguoi-va-moi-truong), mở sau khi đã tự viết.
+
 14. **NN** *Large amounts of food are thrown away every day. Why does this happen? What can be done to reduce it?*
 
     ??? example "Dàn ý đề 14"
@@ -219,6 +246,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
 
         **Một câu dùng được:** *An offer of three loaves for the price of two saves nobody money if the third one ends up in the bin.*
 
+        **Bài viết trọn:** [đề 14](../bai-mau-de/moi-truong.md#e-14-thuc-an-bi-vut-bo), mở sau khi đã tự viết.
+
 15. **ĐG** *Some shops now charge customers for every bag they take. Is this a positive or negative development?*
 
     ??? example "Dàn ý đề 15"
@@ -231,6 +260,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
         3. Giới hạn: túi chỉ là một phần. Rau bọc hai lớp nhựa vẫn còn đó, nên việc này nên là bước đầu.
 
         **Một câu dùng được:** *The charge works because it makes customers think for a second before they take a bag.*
+
+        **Bài viết trọn:** [đề 15](../bai-mau-de/moi-truong.md#e-15-tinh-tien-tui-ung-hang), mở sau khi đã tự viết.
 
 ### Đô thị và giao thông
 
@@ -247,6 +278,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
 
         **Một câu dùng được:** *One train can carry as many people as several hundred cars, and it does not have to look for a parking space.*
 
+        **Bài viết trọn:** [đề 16](../bai-mau-de/do-thi.md#e-16-tau-hoa-truoc-uong-bo-sau), mở sau khi đã tự viết.
+
 17. **NN** *Many young people are leaving rural areas. What problems does this cause? What can be done to encourage them to stay?*
 
     ??? example "Dàn ý đề 17"
@@ -260,6 +293,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
 
         **Một câu dùng được:** *A young couple will not stay for a job alone if the nearest school is an hour away.*
 
+        **Bài viết trọn:** [đề 17](../bai-mau-de/do-thi.md#e-17-nguoi-tre-roi-nong-thon), mở sau khi đã tự viết.
+
 18. **ĐG** *In some cities, tall apartment buildings are replacing small houses. Do the advantages of this outweigh the disadvantages?*
 
     ??? example "Dàn ý đề 18"
@@ -272,6 +307,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
         3. So sánh: những cái hại đó thiết kế khắc phục được. Còn nếu không xây lên cao, thành phố lan ra, mất ruộng và kẹt xe, khó quay lại.
 
         **Một câu dùng được:** *A city that cannot grow upwards will grow outwards, and the fields that it covers are lost for good.*
+
+        **Bài viết trọn:** [đề 18](../bai-mau-de/do-thi.md#e-18-chung-cu-cao-tang-thay-nha-nho), mở sau khi đã tự viết.
 
 ### Sức khỏe
 
@@ -292,6 +329,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
 
         **Một câu dùng được:** *If free meals are only for the poor, the children who need them most may be too ashamed to take them.*
 
+        **Bài viết trọn:** [đề 20](../bai-mau-de/suc-khoe.md#e-20-bua-trua-mien-phi-o-truong), mở sau khi đã tự viết.
+
 21. **HQĐ** *Some people think that health information on the internet is useful for patients, while others think that it is dangerous. Discuss both views and give your own opinion.*
 
     ??? example "Dàn ý đề 21"
@@ -304,6 +343,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
         3. Ý mình: ranh giới là **ai ra quyết định**. Bác sĩ nên giới thiệu vài trang tin cậy, vì đằng nào bệnh nhân cũng sẽ tìm.
 
         **Một câu dùng được:** *Patients will search the internet anyway, so doctors should tell them which websites they can trust.*
+
+        **Bài viết trọn:** [đề 21](../bai-mau-de/suc-khoe.md#e-21-thong-tin-suc-khoe-tren-mang), mở sau khi đã tự viết.
 
 ### Nhà nước, luật pháp, văn hóa
 
@@ -320,6 +361,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
 
         **Một câu dùng được:** *A stadium that is full for two weeks and empty for twenty years is a poor use of public money.*
 
+        **Bài viết trọn:** [đề 22](../bai-mau-de/nha-nuoc-van-hoa.md#e-22-ngan-sach-cho-su-kien-the-thao), mở sau khi đã tự viết.
+
 23. **HQĐ** *Some people believe that old buildings should be protected, while others think that they should be replaced by modern ones. Discuss both views and give your own opinion.*
 
     ??? example "Dàn ý đề 23"
@@ -332,6 +375,8 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
         3. Ý mình: cách thứ ba là **dùng lại**. Nhà máy cũ thành thư viện, giữ mặt ngoài, làm mới bên trong.
 
         **Một câu dùng được:** *An empty building falls down in the end, so the best way to protect an old factory is to turn it into something useful.*
+
+        **Bài viết trọn:** [đề 23](../bai-mau-de/nha-nuoc-van-hoa.md#e-23-giu-hay-thay-toa-nha-cu), mở sau khi đã tự viết.
 
 24. **ĐG** *In many parts of the world, small local languages are disappearing. Is this a serious problem, or a natural development?*
 
@@ -346,7 +391,15 @@ Dạng: **YK** nêu ý kiến, **HQĐ** hai quan điểm, **ĐG** tích cực ha
 
         **Một câu dùng được:** *Children can grow up with two languages, so learning a national language does not have to mean losing a local one.*
 
+        **Bài viết trọn:** [đề 24](../bai-mau-de/nha-nuoc-van-hoa.md#e-24-ngon-ngu-ia-phuong-bien-mat), mở sau khi đã tự viết.
+
+## Đề cho bốn chủ đề còn lại
+
+Phần A của mỗi trang [Truyền thông và quảng cáo](../chu-de/truyen-thong-quang-cao.md), [Toàn cầu hóa và du lịch](../chu-de/toan-cau-hoa-du-lich.md), [Thể thao và nghệ thuật](../chu-de/the-thao-nghe-thuat.md), [Tội phạm và pháp luật](../chu-de/toi-pham-phap-luat.md) có hai đề. Mỗi trang [dạng đề](../dang-de/index.md) có thêm ba đề kèm dàn ý.
+
 ## Task 1
+
+Mỗi trang [loại hình Task 1](../task-1/index.md) có một ví dụ và một đề luyện kèm bài mẫu. Ngoài ra còn sáu đề sau:
 
 | Loại | Đề | Ở đâu |
 |---|---|---|

@@ -27,13 +27,34 @@ Cả bốn việc đều tập lại được. Khó nhất là khi phải làm c
 | [2](ngay/2.md) | Tìm ý, viết đoạn | Một đoạn 5 câu | Một đoạn thân bài | 2 chủ đề, mẫu 6 đến 10 |
 | [3](ngay/3.md) | Dàn ý, mở bài, kết bài | Hai dàn ý | Một bài hoàn chỉnh | 2 chủ đề, mẫu 11 đến 14 |
 | [4](ngay/4.md) | Từ ý tiếng Việt sang câu tiếng Anh | Sửa câu rườm rà | Dịch ý, một bài bấm giờ | 2 chủ đề, từ chính xác, mẫu 15 đến 19 |
-| [5](ngay/5.md) | Writing Task 1 | Nói hai ý lớn của biểu đồ | Hai bài Task 1 | Từ Task 1, mẫu 22 đến 25 |
+| [5](ngay/5.md) | Writing Task 1 | Nói hai ý lớn của biểu đồ | Hai bài Task 1 | Từ Task 1, 4 bảng ý tưởng, mẫu 22 đến 25 |
 | [6](ngay/6.md) | Thi thử, sửa bài | Nhận xét bài của mình | Đề 60 phút, viết lại một đoạn | 2 chủ đề, mẫu 20 và 21 |
 | [7](ngay/7.md) | Thi thử lần cuối | Viết tự do, so với Ngày 1 | Đề 60 phút | Ôn cụm từng sai |
+
+## Các phần còn lại
+
+Bảy trang ngày là đường chính. Chỉ học theo bảy trang đó là đủ một vòng. Những phần khác dạy kỹ hơn từng việc, và chỉ cần mở khi kẹt đúng chỗ đó:
+
+| Chỗ kẹt | Trang dạy kỹ |
+|---|---|
+| Đọc đề xong vẫn không chắc đề hỏi gì | [Đọc và phân tích đề](ky-nang/doc-de.md), [Năm dạng đề](dang-de/index.md) |
+| Không có ý, nhất là với đề xa đời sống | [Tìm ý cho mọi loại đề](ky-nang/tim-y.md), [Mười hai chủ đề](chu-de/index.md) |
+| Có ý nhưng viết hai câu là hết | [Viết đoạn thân bài](ky-nang/doan-than-bai.md) |
+| Ngồi lâu trước câu mở bài | [Mở bài và kết bài](ky-nang/mo-bai-ket-bai.md) |
+| Viết bằng tiếng Việt cũng thấy khó | [Viết tiếng Việt, sáu bài nền](viet-van/index.md) |
+| Dùng đi dùng lại vài từ | [Diễn đạt lại bằng lời khác](ky-nang/paraphrase.md), [Từ vựng](tu-vung/index.md) |
+| Câu đúng nhưng đọc thấy rời rạc | [Mạch văn và liên kết](ky-nang/mach-van.md) |
+| Nhìn hình Task 1 mà không biết chọn gì | [Task 1 theo từng loại hình](task-1/index.md) |
+| Không biết lỗi nào đang giữ điểm lại | [Hai mươi lỗi làm mất điểm](ky-nang/loi-mat-diem.md) |
+| Muốn xem một bài trọn vẹn trông ra sao | [Bài viết cho 24 đề](bai-mau-de/index.md) |
+
+Cuối mỗi ngày có mục *Học kỹ hơn*, gợi ý trang nào hợp với bài của ngày đó.
 
 ## Thời gian mỗi ngày
 
 Mỗi ngày có hai lịch: **đủ** (từ 2 giờ rưỡi đến 4 giờ) và **rút gọn** (khoảng 1 giờ 45 phút đến 2 giờ). Bảng ở đầu mỗi bài ghi rõ phần nào giữ, phần nào bỏ. Nên chia thành hai hoặc ba buổi, đừng học liền một mạch.
+
+Nếu học được cả ngày, thêm một hoặc hai trang trong mục *Học kỹ hơn* sau khi xong lịch đủ. Đừng cố đọc hết mọi trang trong một tuần: thời gian viết quan trọng hơn thời gian đọc.
 
 Nếu một hôm chỉ có 40 phút, hãy viết. Đọc bài giảng có thể dời lại, còn kỹ năng viết chỉ lên khi viết.
 
@@ -42,8 +63,8 @@ Nếu một hôm chỉ có 40 phút, hãy viết. Đọc bài giảng có thể 
 Đây là chuyện bình thường ở những ngày đầu. Có ba chỗ dựa, dùng theo thứ tự:
 
 1. [Bài viết có hướng dẫn](huong-dan/index.md): một đề chia thành những bước nhỏ, mỗi bước có gợi ý.
-2. [Tám chủ đề](chu-de/index.md): bảng ý tưởng và từ vựng cho từng nhóm đề.
-3. [Đề luyện](kho/de-luyen.md): 24 đề kèm dàn ý gấp lại hoặc bài mẫu để đối chiếu.
+2. [Mười hai chủ đề](chu-de/index.md): bảng ý tưởng và từ vựng cho từng nhóm đề.
+3. [Đề luyện](kho/de-luyen.md): 24 đề, mỗi đề có dàn ý gấp lại và một bài viết trọn để đối chiếu.
 
 ## Kỳ vọng hợp lý sau một tuần
 

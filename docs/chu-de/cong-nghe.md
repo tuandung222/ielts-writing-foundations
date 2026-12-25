@@ -14,6 +14,10 @@ Rất ít đề hỏi "công nghệ tốt hay xấu" một cách chung chung. Đ
 | Người lớn tuổi bị bỏ lại | Khi ngân hàng đóng chi nhánh và chuyển hết lên ứng dụng, người không quen dùng điện thoại phải nhờ con cháu, và mất sự tự chủ. | *When a bank closes its branches, older customers who cannot use an app lose their independence.* |
 | Thông tin sai lan nhanh | Bấm chia sẻ mất một giây, kiểm tra mất mười phút, nên ít ai kiểm tra. Hậu quả có thể là chữa bệnh theo lời đồn. | *It takes a second to share a story and ten minutes to check it, so few people do.* |
 | Máy thay người ở một số việc | Việc lặp lại mất trước. Người 50 tuổi mất việc khó học nghề mới hơn người 25 tuổi, nên cần được đào tạo lại. | *Older workers who lose routine jobs need training, because it is harder for them to start again.* |
+| Trẻ lớn lên cùng màn hình | Bé ba tuổi được đưa điện thoại để ngồi yên trong quán. Lên tám, không có màn hình thì em không biết chơi gì. Thói quen có từ sớm rất khó bỏ. | *A child who is given a phone to keep him quiet at three may not know how to play without one at eight.* |
+| Dịch vụ miễn phí được trả bằng dữ liệu cá nhân | Ứng dụng bản đồ miễn phí biết mỗi ngày mình đi đâu. Phần lớn người dùng bấm "đồng ý" mà không đọc điều khoản. | *Most people accept the conditions of a free app without reading them, and so give away their personal data.* |
+| Công nghệ cũng tạo ra việc mới | Hai mươi năm trước chưa có nghề giao đồ ăn đặt qua ứng dụng hay bán hàng qua video. Việc cũ mất đi, việc mới xuất hiện ở chỗ khác. Đây là lý lẽ mạnh nhất của phía lạc quan. | *Twenty years ago, nobody earned a living by delivering meals that were ordered through an app.* |
+| Về lâu dài, người ta nhớ ít đi vì máy nhớ hộ | Trước đây ai cũng thuộc số điện thoại của người nhà, giờ thì không. Điều tương tự đang xảy ra với đường đi và phép tính nhẩm. | *Few people now remember their relatives' phone numbers, because their phones remember for them.* |
 
 ## Từ vựng
 

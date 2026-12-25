@@ -38,7 +38,14 @@ def test_so_cum_khop_so_ghi_trong_bai():
         "task-1": len(BO_TU["task-1"]),
     }.items():
         assert re.search(rf"\({ma}\.md\) \| {so} \|", NOI_DUNG["tu-vung/index.md"])
-    assert sum(len(BO_TU[ma]) for ma in CHU_DE) == 144
+    tong_chu_de = sum(len(BO_TU[ma]) for ma in CHU_DE)
+    assert re.search(rf"chu-de/index\.md\) \| {tong_chu_de} \|", NOI_DUNG["tu-vung/index.md"])
+
+
+def test_moi_trang_deu_co_trong_muc_luc():
+    nav = (GOC / "mkdocs.yml").read_text(encoding="utf-8").split("\nnav:\n")[1]
+    trong_nav = re.findall(r": ([\w/-]+\.md)$", nav, re.M)
+    assert sorted(trong_nav) == sorted(NOI_DUNG)
 
 
 def test_khong_co_cum_trung():
@@ -84,7 +91,9 @@ def test_bai_mau_dung_so_tu(bai, it, nhieu):
 
 
 def test_du_bai_mau():
-    assert len(list(bai_mau())) == 12
+    so = Counter(p.id.split("/")[0] for p in bai_mau())
+    # 24 đề, đề 19 có bài ở kho; mỗi dạng đề một bài; mỗi loại hình Task 1 hai bài.
+    assert (so["bai-mau-de"], so["dang-de"], so["task-1"]) == (23, 5, 14)
 
 
 @pytest.mark.parametrize("ngay", range(1, 8))
@@ -112,11 +121,25 @@ def test_so_de():
     assert [int(n) for n in re.findall(r"^(\d+)\. \*\*", text, re.M)] == list(range(1, 25))
 
 
-def test_moi_de_task_2_co_dan_y_hoac_bai_mau():
+def test_moi_de_task_2_co_dan_y_va_bai_mau():
     khoi = re.split(r"^\d+\. (?=\*\*)", NOI_DUNG["kho/de-luyen.md"], flags=re.M)[1:]
     assert len(khoi) == 24
     for so, k in enumerate(khoi, 1):
-        assert f"Dàn ý đề {so}" in k or "bai-mau.md#dang" in k, so
+        if so == 19:
+            assert "bai-mau.md#dang" in k
+            continue
+        assert f"Dàn ý đề {so}" in k, so
+        trang = re.search(rf"\[đề {so}\]\(\.\./(bai-mau-de/[\w-]+\.md)#e-{so}-", k)[1]
+        # Bài mẫu phải chép đúng nguyên văn đề.
+        de = re.match(r"\*\*\w+\*\* (\*[^\n]+\*)\n", k)[1]
+        phan = NOI_DUNG[trang].split(f"## Đề {so}:")[1].split("\n## ")[0]
+        assert f"> {de}" in phan, so
+
+
+def test_bang_y_tuong_du_y():
+    for ma in CHU_DE:
+        bang = NOI_DUNG[f"chu-de/{ma}.md"].split("tưởng\n", 1)[1].split("\n## ")[0]
+        assert len(re.findall(r"^\|", bang, re.M)) - 2 >= 8, ma
 
 
 def test_chu_de_du_bai_tap():
@@ -195,3 +218,5 @@ def test_trinh_bay(ten):
     # Danh sách, bảng phải có dòng trống phía trước thì MkDocs mới dựng đúng.
     assert not re.search(r"^(?![|\-\s>#]|\d+\.)[^\n]+\n\|", text, re.M)
     assert not re.search(r"^(?![|\-\s>#]|\d+\.)[^\n]+\n(?:- |\d+\. )", text, re.M)
+    # Các hàng của một bảng phải thụt như nhau, lệch một hàng là vỡ bảng.
+    assert not re.search(r"^( *)\|[^\n]*\n(?!\1\|) *\|", text, re.M)

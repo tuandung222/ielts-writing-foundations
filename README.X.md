@@ -5,11 +5,15 @@ Lộ trình bằng tiếng Việt cho người thi IELTS Academic, mục tiêu W
 ## Nội dung
 
 - **Bảy bài học**, mỗi ngày có lịch đủ và lịch rút gọn, bài khởi động tiếng Việt, bài giảng, bài tập và phần tự kiểm tra.
-- **Bộ từ vựng 246 cụm**, có câu ví dụ và phần luyện nhớ ngay trên trang. Bản tải về dùng được cho Anki.
+- **Bộ từ vựng 318 cụm**, có câu ví dụ và phần luyện nhớ ngay trên trang. Bản tải về dùng được cho Anki.
 - **25 mẫu ngữ pháp**, mỗi mẫu có khung, ví dụ, lỗi người Việt hay mắc và bài tập kèm đáp án. Thêm phần sửa lỗi 85 câu làm ngay trên trang.
+- **Bảy trang kỹ năng Task 2**: đọc đề, tìm ý, viết đoạn, mở bài và kết bài, diễn đạt lại, mạch văn, hai mươi lỗi hay gặp.
+- **Năm dạng đề Task 2**, mỗi dạng có ba khung dàn ý, một đề làm trọn từ đầu tới cuối và ba đề luyện.
+- **Task 1 theo bảy loại hình**: đường, cột, tròn, bảng, hai hình, quy trình, bản đồ. Mỗi loại có một ví dụ làm từng bước và một đề luyện kèm bài mẫu.
+- **Sáu bài viết tiếng Việt**: câu, đoạn, lập luận, dẫn chứng, liên kết, phản bác.
 - **Ba bài viết có hướng dẫn từng bước**, cho lúc đọc đề xong mà chưa biết viết gì.
-- **Tám chủ đề**, mỗi chủ đề có bảng ý tưởng, từ vựng, đoạn mẫu, tám câu dịch và một đoạn văn tự viết.
-- **24 đề Task 2 kèm dàn ý, 6 đề Task 1**, bài mẫu, và một bài mức 6 được phân tích rồi viết lại.
+- **Mười hai chủ đề**, mỗi chủ đề có bảng ý tưởng, từ vựng, đoạn mẫu, tám câu dịch và một đoạn văn tự viết.
+- **24 đề Task 2**, mỗi đề có dàn ý và một bài viết trọn. Thêm 6 đề Task 1 và một bài mức 6 được phân tích rồi viết lại.
 - **Trang tập chấm** dựa trên bốn bài của thí sinh mà IELTS công bố kèm band.
 - **Kế hoạch bốn tuần sau đó**, 15 phút mỗi ngày, để giữ việc viết ở cả hai thứ tiếng.
 

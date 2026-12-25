@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Arial, Helvetica, sans-serif">
+<rect width="640" height="380" fill="#fff"/>
+<text x="320" y="24" text-anchor="middle" font-size="16" fill="#333" font-weight="700">Water used at home per person per day in the same town</text>
+<text x="14" y="60" text-anchor="start" font-size="12" fill="#555">Litres</text>
+<line x1="62" x2="616" y1="336.0" y2="336.0" stroke="#888"/>
+<text x="54" y="340" text-anchor="end" font-size="12" fill="#555">0</text>
+<line x1="62" x2="616" y1="293.0" y2="293.0" stroke="#e2e2e2"/>
+<text x="54" y="297" text-anchor="end" font-size="12" fill="#555">10</text>
+<line x1="62" x2="616" y1="250.0" y2="250.0" stroke="#e2e2e2"/>
+<text x="54" y="254" text-anchor="end" font-size="12" fill="#555">20</text>
+<line x1="62" x2="616" y1="207.0" y2="207.0" stroke="#e2e2e2"/>
+<text x="54" y="211" text-anchor="end" font-size="12" fill="#555">30</text>
+<line x1="62" x2="616" y1="164.0" y2="164.0" stroke="#e2e2e2"/>
+<text x="54" y="168" text-anchor="end" font-size="12" fill="#555">40</text>
+<line x1="62" x2="616" y1="121.0" y2="121.0" stroke="#e2e2e2"/>
+<text x="54" y="125" text-anchor="end" font-size="12" fill="#555">50</text>
+<line x1="62" x2="616" y1="78.0" y2="78.0" stroke="#e2e2e2"/>
+<text x="54" y="82" text-anchor="end" font-size="12" fill="#555">60</text>
+<text x="117" y="360" text-anchor="middle" font-size="13" fill="#333">Showers</text>
+<text x="228" y="360" text-anchor="middle" font-size="13" fill="#333">Toilets</text>
+<text x="339" y="360" text-anchor="middle" font-size="13" fill="#333">Laundry</text>
+<text x="450" y="360" text-anchor="middle" font-size="13" fill="#333">Kitchen</text>
+<text x="561" y="360" text-anchor="middle" font-size="13" fill="#333">Garden</text>
+<rect x="82.4" y="121.0" width="34" height="215.0" fill="#2a78d6"/>
+<text x="99" y="115" text-anchor="middle" font-size="12" fill="#333">50</text>
+<rect x="193.2" y="164.0" width="34" height="172.0" fill="#2a78d6"/>
+<text x="210" y="158" text-anchor="middle" font-size="12" fill="#333">40</text>
+<rect x="304.0" y="207.0" width="34" height="129.0" fill="#2a78d6"/>
+<text x="321" y="201" text-anchor="middle" font-size="12" fill="#333">30</text>
+<rect x="414.8" y="293.0" width="34" height="43.0" fill="#2a78d6"/>
+<text x="432" y="287" text-anchor="middle" font-size="12" fill="#333">10</text>
+<rect x="525.6" y="271.5" width="34" height="64.5" fill="#2a78d6"/>
+<text x="543" y="266" text-anchor="middle" font-size="12" fill="#333">15</text>
+<rect x="336" y="49" width="13" height="13" fill="#2a78d6"/>
+<text x="355" y="60" text-anchor="start" font-size="13" fill="#333">2005</text>
+<rect x="118.4" y="142.5" width="34" height="193.5" fill="#d95f1e"/>
+<text x="135" y="136" text-anchor="middle" font-size="12" fill="#333">45</text>
+<rect x="229.2" y="228.5" width="34" height="107.5" fill="#d95f1e"/>
+<text x="246" y="222" text-anchor="middle" font-size="12" fill="#333">25</text>
+<rect x="340.0" y="250.0" width="34" height="86.0" fill="#d95f1e"/>
+<text x="357" y="244" text-anchor="middle" font-size="12" fill="#333">20</text>
+<rect x="450.8" y="293.0" width="34" height="43.0" fill="#d95f1e"/>
+<text x="468" y="287" text-anchor="middle" font-size="12" fill="#333">10</text>
+<rect x="561.6" y="250.0" width="34" height="86.0" fill="#d95f1e"/>
+<text x="579" y="244" text-anchor="middle" font-size="12" fill="#333">20</text>
+<rect x="481" y="49" width="13" height="13" fill="#d95f1e"/>
+<text x="500" y="60" text-anchor="start" font-size="13" fill="#333">2025</text>
+</svg>

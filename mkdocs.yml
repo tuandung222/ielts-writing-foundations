@@ -8,6 +8,7 @@ theme:
   name: material
   language: vi
   features:
+    - navigation.tabs
     - navigation.sections
     - navigation.top
     - navigation.footer
@@ -63,48 +64,98 @@ extra_css:
   - stylesheets/extra.css
 
 nav:
-  - Lộ trình: index.md
-  - Cách học và sửa bài: cach-hoc.md
-  - Bảy ngày:
-      - "Ngày 1: Đọc đề và trả lời": ngay/1.md
-      - "Ngày 2: Tìm ý và viết đoạn": ngay/2.md
-      - "Ngày 3: Dàn ý, mở bài, kết bài": ngay/3.md
-      - "Ngày 4: Từ ý Việt sang câu Anh": ngay/4.md
-      - "Ngày 5: Writing Task 1": ngay/5.md
-      - "Ngày 6: Thi thử và sửa bài": ngay/6.md
-      - "Ngày 7: Thi thử lần cuối": ngay/7.md
-      - Sau bảy ngày: sau-bay-ngay.md
-  - Viết có hướng dẫn:
-      - Cách dùng: huong-dan/index.md
-      - "Bài 1: Nêu ý kiến": huong-dan/1.md
-      - "Bài 2: Lợi có hơn hại": huong-dan/2.md
-      - "Bài 3: Hai câu hỏi": huong-dan/3.md
-  - Từ vựng:
-      - Cách học và lịch: tu-vung/index.md
-      - Cụm từ theo chức năng: tu-vung/chuc-nang.md
-      - Từ chính xác: tu-vung/tu-chinh-xac.md
-      - Từ vựng Task 1: tu-vung/task-1.md
-      - Ôn tập cả bộ: tu-vung/on-tap.md
-  - Tám chủ đề:
-      - Cách dùng: chu-de/index.md
-      - Công nghệ: chu-de/cong-nghe.md
-      - Gia đình và xã hội: chu-de/gia-dinh-xa-hoi.md
-      - Giáo dục: chu-de/giao-duc.md
-      - Công việc: chu-de/cong-viec.md
-      - Môi trường: chu-de/moi-truong.md
-      - Đô thị và giao thông: chu-de/do-thi.md
-      - Sức khỏe: chu-de/suc-khoe.md
-      - Nhà nước, luật pháp, văn hóa: chu-de/nha-nuoc-van-hoa.md
-  - Ngữ pháp:
-      - Danh sách 25 mẫu: ngu-phap/index.md
-      - "A. Nền của câu đúng": ngu-phap/a-cau-dung.md
-      - "B. Nối hai ý": ngu-phap/b-noi-y.md
-      - "C. Câu giàu thông tin": ngu-phap/c-cau-giau-thong-tin.md
-      - "D. Mẫu câu Task 1": ngu-phap/d-task-1.md
-      - Luyện sửa lỗi: ngu-phap/luyen-tap.md
+  - Lộ trình:
+      - Tổng quan: index.md
+      - Cách học và sửa bài: cach-hoc.md
+      - Bảy ngày:
+          - "Ngày 1: Đọc đề và trả lời": ngay/1.md
+          - "Ngày 2: Tìm ý và viết đoạn": ngay/2.md
+          - "Ngày 3: Dàn ý, mở bài, kết bài": ngay/3.md
+          - "Ngày 4: Từ ý Việt sang câu Anh": ngay/4.md
+          - "Ngày 5: Writing Task 1": ngay/5.md
+          - "Ngày 6: Thi thử và sửa bài": ngay/6.md
+          - "Ngày 7: Thi thử lần cuối": ngay/7.md
+          - Sau bảy ngày: sau-bay-ngay.md
+  - Task 2:
+      - Kỹ năng:
+          - Đọc và phân tích đề: ky-nang/doc-de.md
+          - Tìm ý cho mọi loại đề: ky-nang/tim-y.md
+          - Viết đoạn thân bài: ky-nang/doan-than-bai.md
+          - Mở bài và kết bài: ky-nang/mo-bai-ket-bai.md
+          - Diễn đạt lại bằng lời khác: ky-nang/paraphrase.md
+          - Mạch văn và liên kết: ky-nang/mach-van.md
+          - Hai mươi lỗi làm mất điểm: ky-nang/loi-mat-diem.md
+      - Năm dạng đề:
+          - Nhận dạng đề: dang-de/index.md
+          - Nêu ý kiến: dang-de/y-kien.md
+          - Hai quan điểm: dang-de/hai-quan-diem.md
+          - Tích cực, tiêu cực, lợi và hại: dang-de/tich-cuc-tieu-cuc.md
+          - Nguyên nhân, vấn đề, giải pháp: dang-de/nguyen-nhan-giai-phap.md
+          - Hai câu hỏi: dang-de/hai-cau-hoi.md
+      - Viết có hướng dẫn:
+          - Cách dùng: huong-dan/index.md
+          - "Bài 1: Nêu ý kiến": huong-dan/1.md
+          - "Bài 2: Lợi có hơn hại": huong-dan/2.md
+          - "Bài 3: Hai câu hỏi": huong-dan/3.md
+  - Task 1:
+      - Tổng quan: task-1/index.md
+      - Biểu đồ đường: task-1/bieu-do-duong.md
+      - Biểu đồ cột: task-1/bieu-do-cot.md
+      - Biểu đồ tròn: task-1/bieu-do-tron.md
+      - Bảng số liệu: task-1/bang-so-lieu.md
+      - Đề có hai hình: task-1/nhieu-hinh.md
+      - Quy trình: task-1/quy-trinh.md
+      - Bản đồ: task-1/ban-do.md
+  - Viết tiếng Việt:
+      - Sáu bài nền: viet-van/index.md
+      - "Bài 1: Câu rõ ý": viet-van/1-cau-ro-y.md
+      - "Bài 2: Đoạn văn": viet-van/2-doan-van.md
+      - "Bài 3: Lập luận": viet-van/3-lap-luan.md
+      - "Bài 4: Dẫn chứng và chi tiết": viet-van/4-dan-chung.md
+      - "Bài 5: Liên kết câu và đoạn": viet-van/5-lien-ket.md
+      - "Bài 6: Nhượng bộ và phản bác": viet-van/6-phan-bac.md
+  - Từ vựng và ngữ pháp:
+      - Từ vựng:
+          - Cách học và lịch: tu-vung/index.md
+          - Cụm từ theo chức năng: tu-vung/chuc-nang.md
+          - Từ chính xác: tu-vung/tu-chinh-xac.md
+          - Từ vựng Task 1: tu-vung/task-1.md
+          - Ôn tập cả bộ: tu-vung/on-tap.md
+      - Mười hai chủ đề:
+          - Cách dùng: chu-de/index.md
+          - Công nghệ: chu-de/cong-nghe.md
+          - Gia đình và xã hội: chu-de/gia-dinh-xa-hoi.md
+          - Giáo dục: chu-de/giao-duc.md
+          - Công việc: chu-de/cong-viec.md
+          - Môi trường: chu-de/moi-truong.md
+          - Đô thị và giao thông: chu-de/do-thi.md
+          - Sức khỏe: chu-de/suc-khoe.md
+          - Nhà nước, luật pháp, văn hóa: chu-de/nha-nuoc-van-hoa.md
+          - Truyền thông và quảng cáo: chu-de/truyen-thong-quang-cao.md
+          - Toàn cầu hóa và du lịch: chu-de/toan-cau-hoa-du-lich.md
+          - Thể thao và nghệ thuật: chu-de/the-thao-nghe-thuat.md
+          - Tội phạm và pháp luật: chu-de/toi-pham-phap-luat.md
+      - Ngữ pháp:
+          - Danh sách 25 mẫu: ngu-phap/index.md
+          - "A. Nền của câu đúng": ngu-phap/a-cau-dung.md
+          - "B. Nối hai ý": ngu-phap/b-noi-y.md
+          - "C. Câu giàu thông tin": ngu-phap/c-cau-giau-thong-tin.md
+          - "D. Mẫu câu Task 1": ngu-phap/d-task-1.md
+          - Luyện sửa lỗi: ngu-phap/luyen-tap.md
   - Đề và bài mẫu:
-      - Thang chấm và mục tiêu 6.5: kho/tu-cham.md
       - Đề luyện: kho/de-luyen.md
-      - Bài mẫu: kho/bai-mau.md
-      - Tập chấm bài thật: kho/tap-cham.md
-      - Nguồn tham khảo: kho/nguon.md
+      - Bài viết cho 24 đề:
+          - Cách dùng: bai-mau-de/index.md
+          - Công nghệ: bai-mau-de/cong-nghe.md
+          - Gia đình và xã hội: bai-mau-de/gia-dinh-xa-hoi.md
+          - Giáo dục: bai-mau-de/giao-duc.md
+          - Công việc: bai-mau-de/cong-viec.md
+          - Môi trường: bai-mau-de/moi-truong.md
+          - Đô thị và giao thông: bai-mau-de/do-thi.md
+          - Sức khỏe: bai-mau-de/suc-khoe.md
+          - Nhà nước, luật pháp, văn hóa: bai-mau-de/nha-nuoc-van-hoa.md
+      - Bài mẫu có phân tích: kho/bai-mau.md
+      - Thang chấm:
+          - Thang chấm và mục tiêu 6.5: kho/tu-cham.md
+          - Tập chấm bài thật: kho/tap-cham.md
+          - Nguồn tham khảo: kho/nguon.md
